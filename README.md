@@ -2,4 +2,4 @@
 
 The website for Small Loop Studio: small, careful tools for people who write code.
 
-One static page (`index.html` and `styles.css`) with no build step, published with GitHub Pages. Light and dark modes follow the visitor's system setting, both in Nord colours.
+One static page (`index.html` and `styles.css`) with no build step, published with GitHub Pages. Light and dark modes follow the visitor's system setting, both in Nord colors.

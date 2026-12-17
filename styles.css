@@ -1,7 +1,7 @@
 /* Small Loop Studio: one stylesheet, no build step. Light and dark follow the visitor's system setting. */
 
-/* The five loop colours run input to output: Frost blue, Frost cyan, Aurora green, yellow and orange. */
-/* Colours are Nord (nordtheme.com): Snow Storm and Polar Night for surfaces and text,
+/* The five loop colors run input to output: Frost blue, Frost cyan, Aurora green, yellow and orange. */
+/* Colors are Nord (nordtheme.com): Snow Storm and Polar Night for surfaces and text,
    Frost and Aurora for the accents, the same order as the logo's loop. */
 :root {
   --bg: #ECEFF4;
