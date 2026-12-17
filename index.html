@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Small Loop Studio: small, careful tools for people who write code</title>
+  <meta name="description" content="Small Loop Studio makes small, careful developer tools, games and learning things. First up: the Inherited Code Kit for Claude Code.">
+  <meta name="theme-color" content="#ECEFF4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2E3440" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://smallloopstudio.com/">
+
+  <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Small Loop Studio">
+  <meta property="og:title" content="Small Loop Studio">
+  <meta property="og:description" content="Small, careful tools for people who write code. New: the Inherited Code Kit for Claude Code.">
+  <meta property="og:url" content="https://smallloopstudio.com/">
+  <meta property="og:image" content="https://smallloopstudio.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Small Loop Studio logo with the line: Small, careful tools for people who write code.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Small Loop Studio, home">
+        <picture>
+          <source srcset="/assets/logo-on-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="/assets/logo-on-light.svg" alt="Small Loop Studio" width="185" height="40">
+        </picture>
+      </a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#kit">Inherited Code Kit</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#support">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <h1 id="hero-title">Small, careful tools for <span class="accent">people who write code.</span></h1>
+      <p class="lede">Small Loop Studio makes developer tools, games and learning things that do one job well and are small enough to read before you trust them.</p>
+    </section>
+
+    <section id="kit" class="wrap product" aria-labelledby="kit-title">
+      <div class="loop-bar" aria-hidden="true"></div>
+      <div class="product-card">
+        <div class="product-main">
+          <p class="eyebrow">New for Claude Code</p>
+          <h2 id="kit-title">Inherited Code Kit</h2>
+          <p class="tagline">Change code you didn't write, without breaking what it already does.</p>
+          <p>You've inherited a codebase from a colleague who left, a contractor, or your own self from three years ago. It works, mostly, and nobody is sure why. The kit gives Claude Code one careful workflow for that job.</p>
+
+          <ol class="steps" aria-label="The workflow">
+            <li><strong>Map</strong> the codebase in one page, with the hotspots and the surprises.</li>
+            <li><strong>Pin</strong> what it does today with characterization tests, odd bits included.</li>
+            <li><strong>Find the gaps</strong> no test would catch, ranked by risk.</li>
+            <li><strong>Refactor</strong> in small steps that undo themselves when a test goes red.</li>
+            <li><strong>Review</strong> the diff for behavior you didn't mean to change.</li>
+            <li><strong>Hand over</strong> with a pull request description or notes for the next developer.</li>
+          </ol>
+
+          <p class="small">Four skills and two agents, all plain Markdown. No scripts, no hooks, nothing that runs on install, so you can read the whole kit in ten minutes. Comes with a five-minute sample project and a walkthrough with example output for every step.</p>
+        </div>
+
+        <aside class="buy-box" aria-label="Price and purchase">
+          <p class="price"><span class="from">Pay what you want</span><span class="amount">$14</span><span class="note">suggested, $9 minimum</span></p>
+          <!-- STORE LINK: before launch, replace this span with <a class="button" href="GUMROAD_LINK">Get the kit on Gumroad</a> -->
+          <span class="button is-soon" aria-disabled="true">Coming soon on Gumroad</span>
+          <ul class="facts">
+            <li>Instant download, version 1.0.0</li>
+            <li>Free updates for all 1.x versions</li>
+            <li>One-developer license</li>
+            <li>Needs a recent version of Claude Code</li>
+          </ul>
+          <p class="fine">Checkout and any sales tax are handled by Gumroad.</p>
+        </aside>
+      </div>
+
+      <figure class="video" aria-labelledby="video-caption">
+        <!-- VIDEO: when the demo is on YouTube, replace this block's contents with the embed, for example:
+             <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Inherited Code Kit demo"
+                     allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe> -->
+        <div class="video-frame">
+          <img src="/assets/kit-demo-poster.jpg" alt="Demo video still: the kit pinning a pricing module's behavior, with 15 tests passing" width="1280" height="720" loading="lazy">
+          <span class="video-badge">Demo video coming soon</span>
+        </div>
+        <figcaption id="video-caption">A three-minute demo of the kit on its own sample project.</figcaption>
+      </figure>
+    </section>
+
+    <section id="faq" class="wrap faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions</h2>
+
+      <details>
+        <summary>What do I need to use it?</summary>
+        <p>A recent version of Claude Code. Unzip the download into your Claude Code skills folder, or load it for one session with <code>claude --plugin-dir</code>. It works with any language Claude Code can read and the test runner your project already uses.</p>
+      </details>
+
+      <details>
+        <summary>Does it change my permission settings?</summary>
+        <p>No. Claude Code still asks before running commands or editing files, as usual. The map, gap-finding and review steps never edit your source, and the refactor step only runs when you ask.</p>
+      </details>
+
+      <details>
+        <summary>Aren't there free skills for this already?</summary>
+        <p>There are single skills for parts of it. This kit is one tested workflow where each step hands off to the next, kept small enough to read before you install it.</p>
+      </details>
+
+      <details>
+        <summary>What's your refund policy?</summary>
+        <p>Because it's a digital download, sales are final once you've downloaded the kit. The one exception: if it doesn't work for you and we can't fix it within 14 days of you telling us, you get a refund. The support address goes up here when the kit is released.</p>
+      </details>
+
+      <details>
+        <summary>Do I get updates?</summary>
+        <p>Yes. Every 1.x update is free, and you can download the latest version any time from your Gumroad library.</p>
+      </details>
+    </section>
+
+    <section id="support" class="wrap support" aria-labelledby="support-title">
+      <h2 id="support-title">Support</h2>
+      <p>The support address goes up here when the Inherited Code Kit is released. A real person will read every message.</p>
+      <p class="small">More from the studio is on the way, including puzzle games and learning tools.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>&copy; 2026 Small Loop Studio</p>
+      <p class="small">Claude Code is a product of Anthropic. The Inherited Code Kit is an independent product, not made or endorsed by Anthropic.</p>
+    </div>
+  </footer>
+</body>
+</html>
